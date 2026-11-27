@@ -1,21 +1,19 @@
 <h1 align="center">Hi 👋, I'm Jan Nisar</h1>
 <h3 align="center">Data Analyst | SQL | Power BI | Excel | Python</h3>
 
+- 🔭 Completed Projects [Customer Service & Complaint Analytics](https://github.com/123janay/Customer-Service-Complaint-Analysis)) 
+
+- 🔭 Completed Projects [Bentley Systems – Customer Support Data Analysis](https://github.com/123janay/Bentley_Customer_Support_Analysis)
+  
 - 🔭 Completed Projects [Logistics-Delivery-Analytics](https://github.com/123janay/Logistics-Delivery-Analytics)
   
 - 🔭 Completed Projects [hospital-data-analysis-sql](https://github.com/123janay/hospital-data-analysis-sql)
 
 - 🔭 Completed Projects [Retail-Sales-SQL-Analysis](https://github.com/123janay/Retail-Sales-SQL-Analysis)
 
-- 🔭 Completed Projects [Diabetes-Health-Indicator-Dashboard](https://github.com/123janay/Diabetes-Health-Indicator-Dashboard)
-
 - 🔭 Completed Projects [Power-Bi-Sales-Dashboard](https://github.com/123janay/Power-Bi-Sales-Dashboard)
 
 - 🔭 Completed Projects [Power-Bi-Logistic-Dashboard](https://github.com/123janay/Power-Bi-Logistic-Dashboard)
-
-- 🔭 Completed Projects [FIFA World Cup 2022 Qatar – Match Analysis Dashboard](https://github.com/123janay/Power-Bi-FIFA-Qatar-World-Cup-2022-Analysis)
-
-- 🔭 Completed Projects [Climate-Change-Analysis-Bashboard](https://github.com/123janay/Climate-Change-Analysis-Bashboard)
 
 
 - 🌱 I’m currently learning **Advanced SQL, Power BI & Python for Data Analytics**
