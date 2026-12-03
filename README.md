@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Jan Nisar</h1>
 <h3 align="center">Data Analyst | SQL | Power BI | Excel | Python</h3>
 
+- 🔭 Completed Project [International Banking Transactions Analysis (Meezan Bank)](https://github.com/123janay/International-Banking-Transactions-Analysis-Meezan-Bank-))
+
 - 🔭 Completed Project [Customer Service & Complaint Analytics](https://github.com/123janay/Customer-Service-Complaint-Analysis)) 
 
 - 🔭 Completed Project [Bentley Systems – Customer Support Data Analysis](https://github.com/123janay/Bentley_Customer_Support_Analysis)
