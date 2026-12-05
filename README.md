@@ -1,5 +1,7 @@
-<h1 align="center">Hi 👋, I'm Jan Nisar</h1>
+<h1 align="center">Hi , I'm Jan Nisar</h1>
 <h3 align="center">Data Analyst | SQL | Power BI | Excel | Python</h3>
+
+- 🔭 Completed Project [Telecom Customer Churn Analysis](https://github.com/123janay/Telecom-Customer-Churn-Analysis)
 
 - 🔭 Completed Project [International Banking Transactions Analysis (Meezan Bank)](https://github.com/123janay/International-Banking-Transactions-Analysis-Meezan-Bank-))
 
